@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SDN 1 Sidokarto | Website Sekolah</title>
+<meta name="description" content="Website informasi dan profil SDN 1 Sidokarto.">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: #243247;
+  background: #f5f8fc;
+  line-height: 1.6;
+}
+header {
+  background: #073b78;
+  color: white;
+  padding: 15px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: white;
+  color: #073b78;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+.logo h2 {
+  font-size: 17px;
+}
+.logo p {
+  font-size: 11px;
+  opacity: .8;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+nav a:hover {
+  color: #ffdc70;
+}
+.hero {
+  min-height: 480px;
+  background:
+    linear-gradient(90deg,rgba(0,30,70,.88),rgba(0,40,80,.25)),
+    url("https://raw.githubusercontent.com/khaizuranrifqiausaf-beep/sd_1_sidokarto_/main/IMG_632aa5a8-9201-4fe7-ab63-b9545ae08db3.jpg")
+    center 45% / cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  color: white;
+}
+.hero-content {
+  max-width: 650px;
+}
+.hero small {
+  color: #ffdc70;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.hero h1 {
+  font-size: clamp(32px,6vw,54px);
+  line-height: 1.15;
+  margin: 15px 0;
+}
+.hero p {
+  font-size: 16px;
+  max-width: 550px;
+  margin-bottom: 25px;
+}
+.btn {
+  display: inline-block;
+  background: #ffcf47;
+  color: #17365c;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+section {
+  padding: 65px 8%;
+}
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+.section-title h2 {
+  color: #073b78;
+  font-size: 28px;
+}
+.section-title p {
+  color: #718096;
+}
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+.about h2 {
+  color: #073b78;
+  margin-bottom: 15px;
+}
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+}
+.info-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #102b4b10;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #102b4b10;
+}
+.card .symbol {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.card h3 {
+  color: #073b78;
+  margin-bottom: 8px;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.gallery img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #dce5ef;
+}
+.gallery-item {
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #102b4b10;
+}
+.gallery-item p {
+  padding: 10px;
+  font-weight: bold;
+}
+.notice {
+  background: #eaf2fc;
+  border-left: 5px solid #073b78;
+  padding: 20px;
+  border-radius: 7px;
+}
+footer {
+  background: #062b58;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+footer p {
+  font-size: 13px;
+  opacity: .8;
+}
+@media(max-width:750px) {
+  header {
+    justify-content: center;
+  }
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+  .about {
+    grid-template-columns: 1fr;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    min-height: 420px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">SD</div>
+    <div>
+      <h2>SDN 1 SIDOKARTO</h2>
+      <p>Website Informasi Sekolah</p>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#home">Beranda</a>
+    <a href="#profil">Profil</a>
+    <a href="#informasi">Informasi</a>
+    <a href="#galeri">Galeri</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <small>SELAMAT DATANG</small>
+    <h1>SD NEGERI 1 SIDOKARTO</h1>
+    <p>
+      Mengenal lebih dekat lingkungan, profil,
+      dan dokumentasi SDN 1 Sidokarto.
+    </p>
+    <a class="btn" href="#profil">Jelajahi Website</a>
+  </div>
+</section>
+
+<section id="profil">
+  <div class="about">
+    <div>
+      <h2>Profil Sekolah</h2>
+      <p>
+        SD Negeri 1 Sidokarto merupakan sekolah dasar
+        yang menjadi bagian dari lingkungan pendidikan
+        di Sidokarto.
+      </p>
+      <br>
+      <p>
+        Website ini dibuat sebagai halaman informasi
+        dan dokumentasi untuk mengenal SDN 1 Sidokarto
+        lebih dekat.
+      </p>
+    </div>
+    <div class="about-image">
+      <img
+        src="https://raw.githubusercontent.com/khaizuranrifqiausaf-beep/sd_1_sidokarto_/main/IMG_6904acd0-a1fd-4614-92f4-72c1a168661e.jpg"
+        alt="Dokumentasi SDN 1 Sidokarto"
+        loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="informasi">
+  <div class="section-title">
+    <h2>Informasi Sekolah</h2>
+    <p>Mengenal beberapa bagian dari website sekolah</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="symbol">🏫</div>
+      <h3>Profil</h3>
+      <p>Informasi umum mengenai SDN 1 Sidokarto.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">📚</div>
+      <h3>Pendidikan</h3>
+      <p>Informasi seputar lingkungan pendidikan sekolah.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">📷</div>
+      <h3>Dokumentasi</h3>
+      <p>Kumpulan foto dan kenangan sekolah.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeri">
+  <div class="section-title">
+    <h2>Galeri Sekolah</h2>
+    <p>Dokumentasi SDN 1 Sidokarto</p>
+  </div>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img
+        src="https://raw.githubusercontent.com/khaizuranrifqiausaf-beep/sd_1_sidokarto_/main/IMG_632aa5a8-9201-4fe7-ab63-b9545ae08db3.jpg"
+        alt="Gerbang SDN 1 Sidokarto"
+        loading="lazy">
+      <p>Gerbang SDN 1 Sidokarto</p>
+    </div>
+
+    <div class="gallery-item">
+      <img
+        src="https://raw.githubusercontent.com/khaizuranrifqiausaf-beep/sd_1_sidokarto_/main/IMG_6904acd0-a1fd-4614-92f4-72c1a168661e.jpg"
+        alt="Foto bersama di SDN 1 Sidokarto"
+        loading="lazy">
+      <p>Dokumentasi bersama</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="notice">
+    <h2>Terima Kasih Telah Berkunjung!</h2>
+    <p>
+      Semoga halaman informasi ini dapat menjadi
+      dokumentasi dan pengenalan SDN 1 Sidokarto.
+    </p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h3>SDN 1 SIDOKARTO</h3>
+  <p>Website profil dan dokumentasi sekolah</p>
+  <p>&copy; 2026 SDN 1 Sidokarto - Website Konsep</p>
+</footer>
+
+</body>
+</html>
